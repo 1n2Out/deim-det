@@ -1,0 +1,1 @@
+nohup python train_auto.py -c tools/tests/deim.yml tools/tests/dfine.yml --use-amp-fallback-fp32 > train.log 2>&1 & tail -f train.log

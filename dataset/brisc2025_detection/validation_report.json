@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "independent_bbox_method": "Pillow 8-bit threshold lookup + getbbox, distinct from converter numpy min/max",
+  "positive_masks_cross_checked": 4793,
+  "coco_annotation_files_checked": 4,
+  "copied_images": 6000,
+  "recommended_cross_split_exact_hash_overlap": 0,
+  "source_integrity": {
+    "unchanged": true,
+    "source_files": 15591,
+    "release_manifest_rows_verified": 15586
+  },
+  "converter_tests": "10 passed",
+  "training_executed": false,
+  "training_runtime_limit": "Default interpreter has no torch/pycocoeval; engine loading and training were not executed"
+}

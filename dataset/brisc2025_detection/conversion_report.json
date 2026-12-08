@@ -1,0 +1,102 @@
+{
+  "status": "complete",
+  "created_at_utc": "2026-10-17T14:09:36.880831+00:00",
+  "source": "D:/ZJGSU/ThesisWork/DataSet/brisc2025",
+  "output": "D:/ZJGSU/ThesisWork/Task1/work/DEIM_latest/dataset/brisc2025_detection",
+  "seed": 42,
+  "val_ratio": 0.1,
+  "mask_threshold": 127,
+  "categories": [
+    {
+      "id": 0,
+      "name": "glioma",
+      "supercategory": "brain_tumor"
+    },
+    {
+      "id": 1,
+      "name": "meningioma",
+      "supercategory": "brain_tumor"
+    },
+    {
+      "id": 2,
+      "name": "pituitary",
+      "supercategory": "brain_tumor"
+    }
+  ],
+  "box_policy": "one box enclosing all mask pixels strictly greater than threshold; no component filtering",
+  "area_policy": "bbox width * bbox height",
+  "source_manifest_rows_verified": 15586,
+  "source_file_count": 15591,
+  "source_unchanged": true,
+  "copied_images_verified": 6000,
+  "splits": {
+    "train_original": {
+      "images": 5000,
+      "annotations": 3933,
+      "negative_images": 1067,
+      "class_images": {
+        "glioma": 1147,
+        "meningioma": 1329,
+        "no_tumor": 1067,
+        "pituitary": 1457
+      }
+    },
+    "train": {
+      "images": 4491,
+      "annotations": 3531,
+      "negative_images": 960,
+      "class_images": {
+        "glioma": 1032,
+        "meningioma": 1194,
+        "no_tumor": 960,
+        "pituitary": 1305
+      }
+    },
+    "val": {
+      "images": 500,
+      "annotations": 393,
+      "negative_images": 107,
+      "class_images": {
+        "glioma": 115,
+        "meningioma": 133,
+        "no_tumor": 107,
+        "pituitary": 145
+      }
+    },
+    "test": {
+      "images": 1000,
+      "annotations": 860,
+      "negative_images": 140,
+      "class_images": {
+        "glioma": 254,
+        "meningioma": 306,
+        "no_tumor": 140,
+        "pituitary": 300
+      }
+    }
+  },
+  "exact_duplicate_groups": 46,
+  "cross_original_train_test_duplicate_groups": 7,
+  "excluded_train_test_duplicates": [
+    "classification_task/train/meningioma/brisc2025_train_01210_me_ax_t1.jpg",
+    "classification_task/train/meningioma/brisc2025_train_01304_me_ax_t1.jpg",
+    "classification_task/train/pituitary/brisc2025_train_03705_pi_ax_t1.jpg",
+    "classification_task/train/pituitary/brisc2025_train_03749_pi_ax_t1.jpg",
+    "classification_task/train/pituitary/brisc2025_train_04176_pi_co_t1.jpg",
+    "classification_task/train/pituitary/brisc2025_train_04177_pi_co_t1.jpg",
+    "classification_task/train/pituitary/brisc2025_train_04178_pi_co_t1.jpg",
+    "classification_task/train/pituitary/brisc2025_train_04194_pi_co_t1.jpg",
+    "classification_task/train/pituitary/brisc2025_train_04218_pi_co_t1.jpg"
+  ],
+  "recommended_split_exact_hash_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "ignored_low_gray_pixels": 2185716,
+  "limitations": [
+    "No patient identifiers; patient-disjointness cannot be established",
+    "Near duplicates not removed",
+    "Semantic masks do not establish independent lesion instances"
+  ]
+}

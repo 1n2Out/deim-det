@@ -1,0 +1,9 @@
+__include__:
+  - ./deim_brisc2025.yml
+
+# 最终测试入口；沿用主配置当前的模块组合，仅用于 --test-only。
+# 测试不同消融组时，先将主配置的开关设回对应权重的组合。
+# 输出目录继承主配置，评估程序会自动追加 _eval。
+val_dataloader:
+  dataset:
+    ann_file: dataset/brisc2025_detection/annotations/instances_test.json

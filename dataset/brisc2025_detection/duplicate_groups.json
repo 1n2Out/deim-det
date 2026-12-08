@@ -1,0 +1,1914 @@
+[
+  [
+    {
+      "id": 4194,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04194_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_04194_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "02799f7863d49de182357e72179f3cc4e65e70099355f2d5aa2e39d356e492d9",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04194_pi_co_t1.png",
+      "bbox": [
+        222,
+        257,
+        53,
+        35
+      ],
+      "foreground_pixels": 1344,
+      "ignored_low_gray_pixels": 284
+    },
+    {
+      "id": 5827,
+      "source_split": "test",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/test/pituitary/brisc2025_test_00827_pi_co_t1.jpg",
+      "file_name": "test/brisc2025_test_00827_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "02799f7863d49de182357e72179f3cc4e65e70099355f2d5aa2e39d356e492d9",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00827_pi_co_t1.png",
+      "bbox": [
+        220,
+        257,
+        55,
+        35
+      ],
+      "foreground_pixels": 1372,
+      "ignored_low_gray_pixels": 240
+    }
+  ],
+  [
+    {
+      "id": 3749,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_03749_pi_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_03749_pi_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "08690b76457b2b44d58682cece62ec951ef6d30d935ce07df852e97d44434680",
+      "mask": "segmentation_task/train/masks/brisc2025_train_03749_pi_ax_t1.png",
+      "bbox": [
+        209,
+        180,
+        83,
+        72
+      ],
+      "foreground_pixels": 3595,
+      "ignored_low_gray_pixels": 507
+    },
+    {
+      "id": 5751,
+      "source_split": "test",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/test/pituitary/brisc2025_test_00751_pi_ax_t1.jpg",
+      "file_name": "test/brisc2025_test_00751_pi_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "08690b76457b2b44d58682cece62ec951ef6d30d935ce07df852e97d44434680",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00751_pi_ax_t1.png",
+      "bbox": [
+        209,
+        184,
+        82,
+        68
+      ],
+      "foreground_pixels": 3578,
+      "ignored_low_gray_pixels": 474
+    }
+  ],
+  [
+    {
+      "id": 3475,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03475_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03475_no_sa_t1.jpg",
+      "width": 256,
+      "height": 256,
+      "sha256": "092a6997f62fdbaa2bc49469a827ef799ebd70cc75d1b0bf8466c5054241905b",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    },
+    {
+      "id": 3487,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03487_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03487_no_sa_t1.jpg",
+      "width": 256,
+      "height": 256,
+      "sha256": "092a6997f62fdbaa2bc49469a827ef799ebd70cc75d1b0bf8466c5054241905b",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    }
+  ],
+  [
+    {
+      "id": 1276,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01276_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01276_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "09b9031e30e757eb6e648686f0ca412357e86895ebbc52d300d2d0a9305fd417",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01276_me_ax_t1.png",
+      "bbox": [
+        271,
+        153,
+        108,
+        115
+      ],
+      "foreground_pixels": 7205,
+      "ignored_low_gray_pixels": 787
+    },
+    {
+      "id": 1277,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01277_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01277_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "09b9031e30e757eb6e648686f0ca412357e86895ebbc52d300d2d0a9305fd417",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01277_me_ax_t1.png",
+      "bbox": [
+        261,
+        153,
+        115,
+        115
+      ],
+      "foreground_pixels": 8433,
+      "ignored_low_gray_pixels": 786
+    }
+  ],
+  [
+    {
+      "id": 5030,
+      "source_split": "test",
+      "class_name": "glioma",
+      "category_id": 0,
+      "source_image": "classification_task/test/glioma/brisc2025_test_00030_gl_ax_t1.jpg",
+      "file_name": "test/brisc2025_test_00030_gl_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "0de951286256834bd2ddc4e26fe9795265fc200a9f7c85af3fc707eb0bfc8803",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00030_gl_ax_t1.png",
+      "bbox": [
+        254,
+        134,
+        42,
+        50
+      ],
+      "foreground_pixels": 1574,
+      "ignored_low_gray_pixels": 260
+    },
+    {
+      "id": 5092,
+      "source_split": "test",
+      "class_name": "glioma",
+      "category_id": 0,
+      "source_image": "classification_task/test/glioma/brisc2025_test_00092_gl_co_t1.jpg",
+      "file_name": "test/brisc2025_test_00092_gl_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "0de951286256834bd2ddc4e26fe9795265fc200a9f7c85af3fc707eb0bfc8803",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00092_gl_co_t1.png",
+      "bbox": [
+        254,
+        134,
+        42,
+        50
+      ],
+      "foreground_pixels": 1574,
+      "ignored_low_gray_pixels": 260
+    }
+  ],
+  [
+    {
+      "id": 1238,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01238_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01238_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "1105b29d6d5b9c2a3c59314b8fc63c661df43e488beb0d996a1bea7079643b42",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01238_me_ax_t1.png",
+      "bbox": [
+        234,
+        312,
+        106,
+        84
+      ],
+      "foreground_pixels": 6233,
+      "ignored_low_gray_pixels": 542
+    },
+    {
+      "id": 1649,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01649_me_co_t1.jpg",
+      "file_name": "train/brisc2025_train_01649_me_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "1105b29d6d5b9c2a3c59314b8fc63c661df43e488beb0d996a1bea7079643b42",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01649_me_co_t1.png",
+      "bbox": [
+        234,
+        312,
+        106,
+        84
+      ],
+      "foreground_pixels": 6233,
+      "ignored_low_gray_pixels": 542
+    }
+  ],
+  [
+    {
+      "id": 3477,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03477_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03477_no_sa_t1.jpg",
+      "width": 225,
+      "height": 225,
+      "sha256": "1139856fed19589e9f95b7c059324c88a0e77baed54e8e726d496b2cc84b0c8e",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    },
+    {
+      "id": 3493,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03493_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03493_no_sa_t1.jpg",
+      "width": 225,
+      "height": 225,
+      "sha256": "1139856fed19589e9f95b7c059324c88a0e77baed54e8e726d496b2cc84b0c8e",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    }
+  ],
+  [
+    {
+      "id": 3471,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03471_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03471_no_sa_t1.jpg",
+      "width": 236,
+      "height": 236,
+      "sha256": "1e1a27e88f2812b4b950fca09bf5f4b8fe20514826756ac69b37b43c0c73214b",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    },
+    {
+      "id": 3495,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03495_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03495_no_sa_t1.jpg",
+      "width": 236,
+      "height": 236,
+      "sha256": "1e1a27e88f2812b4b950fca09bf5f4b8fe20514826756ac69b37b43c0c73214b",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    }
+  ],
+  [
+    {
+      "id": 1247,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01247_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01247_me_ax_t1.jpg",
+      "width": 455,
+      "height": 500,
+      "sha256": "24f09f91af40e42f2798bbc29df353ce17e6a0c0b533fb923b2fa8f75df6b496",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01247_me_ax_t1.png",
+      "bbox": [
+        144,
+        348,
+        98,
+        104
+      ],
+      "foreground_pixels": 7823,
+      "ignored_low_gray_pixels": 583
+    },
+    {
+      "id": 1268,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01268_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01268_me_ax_t1.jpg",
+      "width": 455,
+      "height": 500,
+      "sha256": "24f09f91af40e42f2798bbc29df353ce17e6a0c0b533fb923b2fa8f75df6b496",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01268_me_ax_t1.png",
+      "bbox": [
+        143,
+        346,
+        98,
+        107
+      ],
+      "foreground_pixels": 7838,
+      "ignored_low_gray_pixels": 594
+    },
+    {
+      "id": 1386,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01386_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01386_me_ax_t1.jpg",
+      "width": 455,
+      "height": 500,
+      "sha256": "24f09f91af40e42f2798bbc29df353ce17e6a0c0b533fb923b2fa8f75df6b496",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01386_me_ax_t1.png",
+      "bbox": [
+        143,
+        346,
+        105,
+        105
+      ],
+      "foreground_pixels": 7937,
+      "ignored_low_gray_pixels": 595
+    }
+  ],
+  [
+    {
+      "id": 3489,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03489_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03489_no_sa_t1.jpg",
+      "width": 236,
+      "height": 269,
+      "sha256": "25dbc9664f03a7af82b74aec6c5497cd94dc5f6f639907656725d0ac88cfd111",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    },
+    {
+      "id": 3497,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03497_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03497_no_sa_t1.jpg",
+      "width": 236,
+      "height": 269,
+      "sha256": "25dbc9664f03a7af82b74aec6c5497cd94dc5f6f639907656725d0ac88cfd111",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    }
+  ],
+  [
+    {
+      "id": 1251,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01251_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01251_me_ax_t1.jpg",
+      "width": 485,
+      "height": 510,
+      "sha256": "2c8be230a33c267864fdce27d56db309cd612981d9bb68b2b3ce9b8f18e57c31",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01251_me_ax_t1.png",
+      "bbox": [
+        281,
+        222,
+        111,
+        114
+      ],
+      "foreground_pixels": 9005,
+      "ignored_low_gray_pixels": 598
+    },
+    {
+      "id": 1652,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01652_me_co_t1.jpg",
+      "file_name": "train/brisc2025_train_01652_me_co_t1.jpg",
+      "width": 485,
+      "height": 510,
+      "sha256": "2c8be230a33c267864fdce27d56db309cd612981d9bb68b2b3ce9b8f18e57c31",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01652_me_co_t1.png",
+      "bbox": [
+        281,
+        222,
+        111,
+        114
+      ],
+      "foreground_pixels": 9005,
+      "ignored_low_gray_pixels": 598
+    }
+  ],
+  [
+    {
+      "id": 3705,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_03705_pi_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_03705_pi_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "39f4f7b252d7809d8d3d2e4521607de2195bf0f66c0592587b1cebd632aac640",
+      "mask": "segmentation_task/train/masks/brisc2025_train_03705_pi_ax_t1.png",
+      "bbox": [
+        223,
+        190,
+        74,
+        58
+      ],
+      "foreground_pixels": 2429,
+      "ignored_low_gray_pixels": 466
+    },
+    {
+      "id": 5737,
+      "source_split": "test",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/test/pituitary/brisc2025_test_00737_pi_ax_t1.jpg",
+      "file_name": "test/brisc2025_test_00737_pi_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "39f4f7b252d7809d8d3d2e4521607de2195bf0f66c0592587b1cebd632aac640",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00737_pi_ax_t1.png",
+      "bbox": [
+        222,
+        190,
+        75,
+        58
+      ],
+      "foreground_pixels": 2315,
+      "ignored_low_gray_pixels": 456
+    }
+  ],
+  [
+    {
+      "id": 4176,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04176_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_04176_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "3e802dd22f483ce4d442fe2c7f1890c1c810ec8c1131b364fd4e4593bf0f268a",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04176_pi_co_t1.png",
+      "bbox": [
+        188,
+        227,
+        103,
+        86
+      ],
+      "foreground_pixels": 4133,
+      "ignored_low_gray_pixels": 676
+    },
+    {
+      "id": 4177,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04177_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_04177_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "3e802dd22f483ce4d442fe2c7f1890c1c810ec8c1131b364fd4e4593bf0f268a",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04177_pi_co_t1.png",
+      "bbox": [
+        188,
+        227,
+        103,
+        86
+      ],
+      "foreground_pixels": 4133,
+      "ignored_low_gray_pixels": 676
+    },
+    {
+      "id": 4178,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04178_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_04178_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "3e802dd22f483ce4d442fe2c7f1890c1c810ec8c1131b364fd4e4593bf0f268a",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04178_pi_co_t1.png",
+      "bbox": [
+        188,
+        227,
+        103,
+        86
+      ],
+      "foreground_pixels": 4133,
+      "ignored_low_gray_pixels": 676
+    },
+    {
+      "id": 5825,
+      "source_split": "test",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/test/pituitary/brisc2025_test_00825_pi_co_t1.jpg",
+      "file_name": "test/brisc2025_test_00825_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "3e802dd22f483ce4d442fe2c7f1890c1c810ec8c1131b364fd4e4593bf0f268a",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00825_pi_co_t1.png",
+      "bbox": [
+        214,
+        226,
+        77,
+        74
+      ],
+      "foreground_pixels": 3519,
+      "ignored_low_gray_pixels": 526
+    }
+  ],
+  [
+    {
+      "id": 2099,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_02099_me_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_02099_me_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "451f339dbf4d33864e0dd8940f533bbeddda6492cf60bb15615342bd467cc721",
+      "mask": "segmentation_task/train/masks/brisc2025_train_02099_me_sa_t1.png",
+      "bbox": [
+        143,
+        181,
+        82,
+        60
+      ],
+      "foreground_pixels": 3438,
+      "ignored_low_gray_pixels": 365
+    },
+    {
+      "id": 2100,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_02100_me_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_02100_me_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "451f339dbf4d33864e0dd8940f533bbeddda6492cf60bb15615342bd467cc721",
+      "mask": "segmentation_task/train/masks/brisc2025_train_02100_me_sa_t1.png",
+      "bbox": [
+        143,
+        179,
+        83,
+        60
+      ],
+      "foreground_pixels": 3364,
+      "ignored_low_gray_pixels": 343
+    }
+  ],
+  [
+    {
+      "id": 1246,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01246_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01246_me_ax_t1.jpg",
+      "width": 213,
+      "height": 237,
+      "sha256": "4951f7ba2e002020c835b3f50136c3249f3ae004624b35a262e65dd431d70e56",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01246_me_ax_t1.png",
+      "bbox": [
+        13,
+        49,
+        82,
+        84
+      ],
+      "foreground_pixels": 4569,
+      "ignored_low_gray_pixels": 465
+    },
+    {
+      "id": 1302,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01302_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01302_me_ax_t1.jpg",
+      "width": 213,
+      "height": 237,
+      "sha256": "4951f7ba2e002020c835b3f50136c3249f3ae004624b35a262e65dd431d70e56",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01302_me_ax_t1.png",
+      "bbox": [
+        15,
+        51,
+        81,
+        81
+      ],
+      "foreground_pixels": 4614,
+      "ignored_low_gray_pixels": 514
+    }
+  ],
+  [
+    {
+      "id": 1237,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01237_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01237_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "622644677145b5202656ca1d281cc6680c12f440a077e4af7f5e85493a1b890f",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01237_me_ax_t1.png",
+      "bbox": [
+        237,
+        318,
+        92,
+        77
+      ],
+      "foreground_pixels": 4751,
+      "ignored_low_gray_pixels": 622
+    },
+    {
+      "id": 1648,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01648_me_co_t1.jpg",
+      "file_name": "train/brisc2025_train_01648_me_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "622644677145b5202656ca1d281cc6680c12f440a077e4af7f5e85493a1b890f",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01648_me_co_t1.png",
+      "bbox": [
+        237,
+        318,
+        92,
+        77
+      ],
+      "foreground_pixels": 4751,
+      "ignored_low_gray_pixels": 622
+    }
+  ],
+  [
+    {
+      "id": 3478,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03478_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03478_no_sa_t1.jpg",
+      "width": 733,
+      "height": 781,
+      "sha256": "66e52289dbb20ebe544be658dbc1345e18f031967fe6f972bfb91dd8a39d48cb",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    },
+    {
+      "id": 3492,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03492_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03492_no_sa_t1.jpg",
+      "width": 733,
+      "height": 781,
+      "sha256": "66e52289dbb20ebe544be658dbc1345e18f031967fe6f972bfb91dd8a39d48cb",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    }
+  ],
+  [
+    {
+      "id": 1460,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01460_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01460_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "6850de4414799ffeff8453156b05e59049870b1e0801f956558ca825482a3a13",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01460_me_ax_t1.png",
+      "bbox": [
+        238,
+        141,
+        106,
+        121
+      ],
+      "foreground_pixels": 6094,
+      "ignored_low_gray_pixels": 732
+    },
+    {
+      "id": 2310,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_02310_me_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_02310_me_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "6850de4414799ffeff8453156b05e59049870b1e0801f956558ca825482a3a13",
+      "mask": "segmentation_task/train/masks/brisc2025_train_02310_me_sa_t1.png",
+      "bbox": [
+        238,
+        141,
+        106,
+        121
+      ],
+      "foreground_pixels": 6094,
+      "ignored_low_gray_pixels": 732
+    }
+  ],
+  [
+    {
+      "id": 4201,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04201_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_04201_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "690ed9d73b96706b833cfbb95e40543fe022c7579ab74693873e2c26766c5efb",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04201_pi_co_t1.png",
+      "bbox": [
+        207,
+        302,
+        72,
+        43
+      ],
+      "foreground_pixels": 2209,
+      "ignored_low_gray_pixels": 403
+    },
+    {
+      "id": 4202,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04202_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_04202_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "690ed9d73b96706b833cfbb95e40543fe022c7579ab74693873e2c26766c5efb",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04202_pi_co_t1.png",
+      "bbox": [
+        207,
+        302,
+        72,
+        43
+      ],
+      "foreground_pixels": 2209,
+      "ignored_low_gray_pixels": 403
+    }
+  ],
+  [
+    {
+      "id": 3994,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_03994_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_03994_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "6c374ab41105e5927d08e15103c8c27416f8e7d03c15c03d104ace5b310bd0ed",
+      "mask": "segmentation_task/train/masks/brisc2025_train_03994_pi_co_t1.png",
+      "bbox": [
+        207,
+        236,
+        79,
+        91
+      ],
+      "foreground_pixels": 4641,
+      "ignored_low_gray_pixels": 523
+    },
+    {
+      "id": 3995,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_03995_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_03995_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "6c374ab41105e5927d08e15103c8c27416f8e7d03c15c03d104ace5b310bd0ed",
+      "mask": "segmentation_task/train/masks/brisc2025_train_03995_pi_co_t1.png",
+      "bbox": [
+        207,
+        236,
+        79,
+        91
+      ],
+      "foreground_pixels": 4641,
+      "ignored_low_gray_pixels": 523
+    }
+  ],
+  [
+    {
+      "id": 3472,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03472_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03472_no_sa_t1.jpg",
+      "width": 200,
+      "height": 210,
+      "sha256": "6eb81fdade7fe9fd565c5e71c5ae80afdae447935f0ac443ca1d1b9d8cb0909e",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    },
+    {
+      "id": 3496,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03496_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03496_no_sa_t1.jpg",
+      "width": 200,
+      "height": 210,
+      "sha256": "6eb81fdade7fe9fd565c5e71c5ae80afdae447935f0ac443ca1d1b9d8cb0909e",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    }
+  ],
+  [
+    {
+      "id": 4741,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04741_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04741_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "7d0738e4f6493b449e20a147b80f674c589dc478dd6b5ccd4fb6ea1c329f0cfe",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04741_pi_sa_t1.png",
+      "bbox": [
+        165,
+        277,
+        49,
+        44
+      ],
+      "foreground_pixels": 1371,
+      "ignored_low_gray_pixels": 336
+    },
+    {
+      "id": 4742,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04742_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04742_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "7d0738e4f6493b449e20a147b80f674c589dc478dd6b5ccd4fb6ea1c329f0cfe",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04742_pi_sa_t1.png",
+      "bbox": [
+        168,
+        277,
+        46,
+        45
+      ],
+      "foreground_pixels": 1387,
+      "ignored_low_gray_pixels": 306
+    },
+    {
+      "id": 4743,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04743_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04743_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "7d0738e4f6493b449e20a147b80f674c589dc478dd6b5ccd4fb6ea1c329f0cfe",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04743_pi_sa_t1.png",
+      "bbox": [
+        163,
+        277,
+        52,
+        44
+      ],
+      "foreground_pixels": 1368,
+      "ignored_low_gray_pixels": 335
+    }
+  ],
+  [
+    {
+      "id": 5262,
+      "source_split": "test",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/test/meningioma/brisc2025_test_00262_me_ax_t1.jpg",
+      "file_name": "test/brisc2025_test_00262_me_ax_t1.jpg",
+      "width": 455,
+      "height": 500,
+      "sha256": "86847c6a4729a4b19bf1b3f58905c68812c6f75ea680c0ccb1621b94e165d16f",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00262_me_ax_t1.png",
+      "bbox": [
+        142,
+        346,
+        98,
+        108
+      ],
+      "foreground_pixels": 8168,
+      "ignored_low_gray_pixels": 525
+    },
+    {
+      "id": 5275,
+      "source_split": "test",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/test/meningioma/brisc2025_test_00275_me_ax_t1.jpg",
+      "file_name": "test/brisc2025_test_00275_me_ax_t1.jpg",
+      "width": 455,
+      "height": 500,
+      "sha256": "86847c6a4729a4b19bf1b3f58905c68812c6f75ea680c0ccb1621b94e165d16f",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00275_me_ax_t1.png",
+      "bbox": [
+        143,
+        345,
+        98,
+        108
+      ],
+      "foreground_pixels": 8299,
+      "ignored_low_gray_pixels": 558
+    }
+  ],
+  [
+    {
+      "id": 4596,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04596_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04596_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "8a4a14e666a67b90bf01bac1b85170bacf41fda33c7a7394d5e82e83c6f6f324",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04596_pi_sa_t1.png",
+      "bbox": [
+        153,
+        248,
+        58,
+        59
+      ],
+      "foreground_pixels": 2351,
+      "ignored_low_gray_pixels": 323
+    },
+    {
+      "id": 4597,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04597_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04597_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "8a4a14e666a67b90bf01bac1b85170bacf41fda33c7a7394d5e82e83c6f6f324",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04597_pi_sa_t1.png",
+      "bbox": [
+        150,
+        248,
+        61,
+        59
+      ],
+      "foreground_pixels": 2363,
+      "ignored_low_gray_pixels": 337
+    }
+  ],
+  [
+    {
+      "id": 4676,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04676_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04676_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "8afa71fed3d0307237b24872056b750f3c06ee0d9527c35241b908eb7404080f",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04676_pi_sa_t1.png",
+      "bbox": [
+        184,
+        231,
+        49,
+        63
+      ],
+      "foreground_pixels": 2140,
+      "ignored_low_gray_pixels": 364
+    },
+    {
+      "id": 4677,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04677_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04677_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "8afa71fed3d0307237b24872056b750f3c06ee0d9527c35241b908eb7404080f",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04677_pi_sa_t1.png",
+      "bbox": [
+        185,
+        229,
+        47,
+        62
+      ],
+      "foreground_pixels": 2060,
+      "ignored_low_gray_pixels": 330
+    }
+  ],
+  [
+    {
+      "id": 5659,
+      "source_split": "test",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/test/no_tumor/brisc2025_test_00659_no_co_t1.jpg",
+      "file_name": "test/brisc2025_test_00659_no_co_t1.jpg",
+      "width": 216,
+      "height": 369,
+      "sha256": "8d7abec740c4d59168bd40626034ce16cc2054a6b46cdf913d1dcaab2671397a",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    },
+    {
+      "id": 5660,
+      "source_split": "test",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/test/no_tumor/brisc2025_test_00660_no_co_t1.jpg",
+      "file_name": "test/brisc2025_test_00660_no_co_t1.jpg",
+      "width": 216,
+      "height": 369,
+      "sha256": "8d7abec740c4d59168bd40626034ce16cc2054a6b46cdf913d1dcaab2671397a",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    }
+  ],
+  [
+    {
+      "id": 4070,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04070_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_04070_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "8e2b4a6d3ce98d740a636942e40c14783eac078cf1758678c9d5aee948057aa7",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04070_pi_co_t1.png",
+      "bbox": [
+        223,
+        286,
+        65,
+        39
+      ],
+      "foreground_pixels": 1675,
+      "ignored_low_gray_pixels": 287
+    },
+    {
+      "id": 4071,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04071_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_04071_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "8e2b4a6d3ce98d740a636942e40c14783eac078cf1758678c9d5aee948057aa7",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04071_pi_co_t1.png",
+      "bbox": [
+        224,
+        286,
+        65,
+        40
+      ],
+      "foreground_pixels": 1617,
+      "ignored_low_gray_pixels": 310
+    }
+  ],
+  [
+    {
+      "id": 3482,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03482_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03482_no_sa_t1.jpg",
+      "width": 236,
+      "height": 236,
+      "sha256": "8e69d582e948d4bdf753ad925311df27bab28db64ba2ee766d5e595cf95cd329",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    },
+    {
+      "id": 3486,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03486_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03486_no_sa_t1.jpg",
+      "width": 236,
+      "height": 236,
+      "sha256": "8e69d582e948d4bdf753ad925311df27bab28db64ba2ee766d5e595cf95cd329",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    }
+  ],
+  [
+    {
+      "id": 5361,
+      "source_split": "test",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/test/meningioma/brisc2025_test_00361_me_ax_t1.jpg",
+      "file_name": "test/brisc2025_test_00361_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "94247e44617a135f0ce0ad29fcdff8c7bf484f3f2e4a9826c2ba4267709e5706",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00361_me_ax_t1.png",
+      "bbox": [
+        168,
+        232,
+        71,
+        76
+      ],
+      "foreground_pixels": 3458,
+      "ignored_low_gray_pixels": 406
+    },
+    {
+      "id": 5429,
+      "source_split": "test",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/test/meningioma/brisc2025_test_00429_me_co_t1.jpg",
+      "file_name": "test/brisc2025_test_00429_me_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "94247e44617a135f0ce0ad29fcdff8c7bf484f3f2e4a9826c2ba4267709e5706",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00429_me_co_t1.png",
+      "bbox": [
+        168,
+        232,
+        71,
+        76
+      ],
+      "foreground_pixels": 3458,
+      "ignored_low_gray_pixels": 406
+    }
+  ],
+  [
+    {
+      "id": 1210,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01210_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01210_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "960155b05ea8f0ddcbcd3a5e29905c2a4b55832f03e5b7d6491c73955960d278",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01210_me_ax_t1.png",
+      "bbox": [
+        200,
+        291,
+        78,
+        84
+      ],
+      "foreground_pixels": 4735,
+      "ignored_low_gray_pixels": 346
+    },
+    {
+      "id": 5344,
+      "source_split": "test",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/test/meningioma/brisc2025_test_00344_me_ax_t1.jpg",
+      "file_name": "test/brisc2025_test_00344_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "960155b05ea8f0ddcbcd3a5e29905c2a4b55832f03e5b7d6491c73955960d278",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00344_me_ax_t1.png",
+      "bbox": [
+        200,
+        292,
+        79,
+        94
+      ],
+      "foreground_pixels": 5038,
+      "ignored_low_gray_pixels": 450
+    }
+  ],
+  [
+    {
+      "id": 4647,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04647_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04647_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "a1ee82164acd190067400d50f236fbb6004c0002fe3c09e4cf2d71752865140b",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04647_pi_sa_t1.png",
+      "bbox": [
+        185,
+        269,
+        52,
+        72
+      ],
+      "foreground_pixels": 1974,
+      "ignored_low_gray_pixels": 381
+    },
+    {
+      "id": 4648,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04648_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04648_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "a1ee82164acd190067400d50f236fbb6004c0002fe3c09e4cf2d71752865140b",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04648_pi_sa_t1.png",
+      "bbox": [
+        184,
+        268,
+        54,
+        74
+      ],
+      "foreground_pixels": 1995,
+      "ignored_low_gray_pixels": 420
+    }
+  ],
+  [
+    {
+      "id": 1240,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01240_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01240_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "a75f3d6a34ffafc4fb88ae4bbd95408fbe07bae9404dcb2931fd9b557f786762",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01240_me_ax_t1.png",
+      "bbox": [
+        233,
+        323,
+        103,
+        87
+      ],
+      "foreground_pixels": 4665,
+      "ignored_low_gray_pixels": 605
+    },
+    {
+      "id": 1651,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01651_me_co_t1.jpg",
+      "file_name": "train/brisc2025_train_01651_me_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "a75f3d6a34ffafc4fb88ae4bbd95408fbe07bae9404dcb2931fd9b557f786762",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01651_me_co_t1.png",
+      "bbox": [
+        233,
+        323,
+        103,
+        87
+      ],
+      "foreground_pixels": 4665,
+      "ignored_low_gray_pixels": 605
+    }
+  ],
+  [
+    {
+      "id": 1469,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01469_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01469_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "aa050bde7cc73aaa0e59adc79f95ba3018346d444340ae65aef92add28224323",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01469_me_ax_t1.png",
+      "bbox": [
+        188,
+        184,
+        69,
+        61
+      ],
+      "foreground_pixels": 1899,
+      "ignored_low_gray_pixels": 429
+    },
+    {
+      "id": 2394,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_02394_me_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_02394_me_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "aa050bde7cc73aaa0e59adc79f95ba3018346d444340ae65aef92add28224323",
+      "mask": "segmentation_task/train/masks/brisc2025_train_02394_me_sa_t1.png",
+      "bbox": [
+        188,
+        184,
+        69,
+        61
+      ],
+      "foreground_pixels": 1899,
+      "ignored_low_gray_pixels": 429
+    }
+  ],
+  [
+    {
+      "id": 1239,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01239_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01239_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "b53353cf2ca67b3a2cfc03843a14a774c08257de9a0f44f016f3c6650955a619",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01239_me_ax_t1.png",
+      "bbox": [
+        234,
+        317,
+        126,
+        88
+      ],
+      "foreground_pixels": 7229,
+      "ignored_low_gray_pixels": 709
+    },
+    {
+      "id": 1650,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01650_me_co_t1.jpg",
+      "file_name": "train/brisc2025_train_01650_me_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "b53353cf2ca67b3a2cfc03843a14a774c08257de9a0f44f016f3c6650955a619",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01650_me_co_t1.png",
+      "bbox": [
+        234,
+        317,
+        126,
+        88
+      ],
+      "foreground_pixels": 7229,
+      "ignored_low_gray_pixels": 709
+    }
+  ],
+  [
+    {
+      "id": 4218,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04218_pi_co_t1.jpg",
+      "file_name": "train/brisc2025_train_04218_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "b5e17076d1427e41a618f92bc72100c1be4df26608223512aac51c911ac1eb88",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04218_pi_co_t1.png",
+      "bbox": [
+        216,
+        280,
+        90,
+        79
+      ],
+      "foreground_pixels": 4649,
+      "ignored_low_gray_pixels": 577
+    },
+    {
+      "id": 5834,
+      "source_split": "test",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/test/pituitary/brisc2025_test_00834_pi_co_t1.jpg",
+      "file_name": "test/brisc2025_test_00834_pi_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "b5e17076d1427e41a618f92bc72100c1be4df26608223512aac51c911ac1eb88",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00834_pi_co_t1.png",
+      "bbox": [
+        216,
+        279,
+        87,
+        81
+      ],
+      "foreground_pixels": 5171,
+      "ignored_low_gray_pixels": 459
+    }
+  ],
+  [
+    {
+      "id": 4494,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04494_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04494_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "c27c953b150b8cfa6c2820bac42a13a5d1b5b6420409973ba07a18542429afd5",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04494_pi_sa_t1.png",
+      "bbox": [
+        183,
+        240,
+        34,
+        42
+      ],
+      "foreground_pixels": 922,
+      "ignored_low_gray_pixels": 240
+    },
+    {
+      "id": 4594,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04594_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04594_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "c27c953b150b8cfa6c2820bac42a13a5d1b5b6420409973ba07a18542429afd5",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04594_pi_sa_t1.png",
+      "bbox": [
+        185,
+        241,
+        35,
+        40
+      ],
+      "foreground_pixels": 1020,
+      "ignored_low_gray_pixels": 153
+    }
+  ],
+  [
+    {
+      "id": 1467,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01467_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01467_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "d8934847ee16e6194ed30b5ba09727b530eaade5f8660632f768619a525a5bbd",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01467_me_ax_t1.png",
+      "bbox": [
+        268,
+        276,
+        68,
+        69
+      ],
+      "foreground_pixels": 3170,
+      "ignored_low_gray_pixels": 395
+    },
+    {
+      "id": 2365,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_02365_me_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_02365_me_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "d8934847ee16e6194ed30b5ba09727b530eaade5f8660632f768619a525a5bbd",
+      "mask": "segmentation_task/train/masks/brisc2025_train_02365_me_sa_t1.png",
+      "bbox": [
+        268,
+        276,
+        68,
+        69
+      ],
+      "foreground_pixels": 3170,
+      "ignored_low_gray_pixels": 395
+    }
+  ],
+  [
+    {
+      "id": 1442,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01442_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01442_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "db01a452cd2bc8950a03e6ea270b6b20e439fde923c9a2cd30b212f3443b698b",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01442_me_ax_t1.png",
+      "bbox": [
+        283,
+        152,
+        80,
+        87
+      ],
+      "foreground_pixels": 4400,
+      "ignored_low_gray_pixels": 436
+    },
+    {
+      "id": 1887,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01887_me_co_t1.jpg",
+      "file_name": "train/brisc2025_train_01887_me_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "db01a452cd2bc8950a03e6ea270b6b20e439fde923c9a2cd30b212f3443b698b",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01887_me_co_t1.png",
+      "bbox": [
+        283,
+        152,
+        80,
+        87
+      ],
+      "foreground_pixels": 4400,
+      "ignored_low_gray_pixels": 436
+    }
+  ],
+  [
+    {
+      "id": 4550,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04550_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04550_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "dea65808e631f46024aaa034984629ab8a455f2b951ca7022f12fa9e62b7c8ff",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04550_pi_sa_t1.png",
+      "bbox": [
+        186,
+        291,
+        50,
+        71
+      ],
+      "foreground_pixels": 2244,
+      "ignored_low_gray_pixels": 363
+    },
+    {
+      "id": 4551,
+      "source_split": "train",
+      "class_name": "pituitary",
+      "category_id": 2,
+      "source_image": "classification_task/train/pituitary/brisc2025_train_04551_pi_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_04551_pi_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "dea65808e631f46024aaa034984629ab8a455f2b951ca7022f12fa9e62b7c8ff",
+      "mask": "segmentation_task/train/masks/brisc2025_train_04551_pi_sa_t1.png",
+      "bbox": [
+        188,
+        300,
+        47,
+        63
+      ],
+      "foreground_pixels": 1961,
+      "ignored_low_gray_pixels": 336
+    }
+  ],
+  [
+    {
+      "id": 3470,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03470_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03470_no_sa_t1.jpg",
+      "width": 233,
+      "height": 218,
+      "sha256": "e0469797181b80d7dbc8d52ad3bd187ed938065ff6d85a25c73eb8c0d0bae700",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    },
+    {
+      "id": 3491,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03491_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03491_no_sa_t1.jpg",
+      "width": 233,
+      "height": 218,
+      "sha256": "e0469797181b80d7dbc8d52ad3bd187ed938065ff6d85a25c73eb8c0d0bae700",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    }
+  ],
+  [
+    {
+      "id": 1456,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01456_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01456_me_ax_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "e2a955142f1b608205f3bc0ef078d801a644682d608e894950e2d1d85b543e75",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01456_me_ax_t1.png",
+      "bbox": [
+        296,
+        147,
+        79,
+        106
+      ],
+      "foreground_pixels": 6353,
+      "ignored_low_gray_pixels": 484
+    },
+    {
+      "id": 2286,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_02286_me_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_02286_me_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "e2a955142f1b608205f3bc0ef078d801a644682d608e894950e2d1d85b543e75",
+      "mask": "segmentation_task/train/masks/brisc2025_train_02286_me_sa_t1.png",
+      "bbox": [
+        296,
+        147,
+        79,
+        106
+      ],
+      "foreground_pixels": 6353,
+      "ignored_low_gray_pixels": 484
+    }
+  ],
+  [
+    {
+      "id": 1667,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01667_me_co_t1.jpg",
+      "file_name": "train/brisc2025_train_01667_me_co_t1.jpg",
+      "width": 341,
+      "height": 395,
+      "sha256": "e2c7bc9c2d735e5b584b329f5cda1aec1f2415b2972c4aa8efc8d0a61e61b280",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01667_me_co_t1.png",
+      "bbox": [
+        34,
+        182,
+        104,
+        100
+      ],
+      "foreground_pixels": 7139,
+      "ignored_low_gray_pixels": 665
+    },
+    {
+      "id": 1668,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01668_me_co_t1.jpg",
+      "file_name": "train/brisc2025_train_01668_me_co_t1.jpg",
+      "width": 341,
+      "height": 395,
+      "sha256": "e2c7bc9c2d735e5b584b329f5cda1aec1f2415b2972c4aa8efc8d0a61e61b280",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01668_me_co_t1.png",
+      "bbox": [
+        35,
+        182,
+        104,
+        100
+      ],
+      "foreground_pixels": 7213,
+      "ignored_low_gray_pixels": 518
+    }
+  ],
+  [
+    {
+      "id": 3467,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03467_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03467_no_sa_t1.jpg",
+      "width": 236,
+      "height": 236,
+      "sha256": "e44e359eed2a16c1262d6b43d709bc29abd1d8d435afa03a8f975629a07676e6",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    },
+    {
+      "id": 3502,
+      "source_split": "train",
+      "class_name": "no_tumor",
+      "category_id": null,
+      "source_image": "classification_task/train/no_tumor/brisc2025_train_03502_no_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_03502_no_sa_t1.jpg",
+      "width": 236,
+      "height": 236,
+      "sha256": "e44e359eed2a16c1262d6b43d709bc29abd1d8d435afa03a8f975629a07676e6",
+      "mask": null,
+      "bbox": null,
+      "foreground_pixels": 0,
+      "ignored_low_gray_pixels": 0
+    }
+  ],
+  [
+    {
+      "id": 1304,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01304_me_ax_t1.jpg",
+      "file_name": "train/brisc2025_train_01304_me_ax_t1.jpg",
+      "width": 201,
+      "height": 251,
+      "sha256": "f3d00bbb942117c2fb62466414d3c466ca283b678200fe87424e4128b80b2dba",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01304_me_ax_t1.png",
+      "bbox": [
+        138,
+        110,
+        24,
+        36
+      ],
+      "foreground_pixels": 606,
+      "ignored_low_gray_pixels": 154
+    },
+    {
+      "id": 5352,
+      "source_split": "test",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/test/meningioma/brisc2025_test_00352_me_ax_t1.jpg",
+      "file_name": "test/brisc2025_test_00352_me_ax_t1.jpg",
+      "width": 201,
+      "height": 251,
+      "sha256": "f3d00bbb942117c2fb62466414d3c466ca283b678200fe87424e4128b80b2dba",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00352_me_ax_t1.png",
+      "bbox": [
+        138,
+        109,
+        25,
+        41
+      ],
+      "foreground_pixels": 644,
+      "ignored_low_gray_pixels": 194
+    }
+  ],
+  [
+    {
+      "id": 5415,
+      "source_split": "test",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/test/meningioma/brisc2025_test_00415_me_co_t1.jpg",
+      "file_name": "test/brisc2025_test_00415_me_co_t1.jpg",
+      "width": 341,
+      "height": 395,
+      "sha256": "f55311fb8ccf1b86450233262bd00b176bd1c404e5849b59c0a3cd5e4440626b",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00415_me_co_t1.png",
+      "bbox": [
+        32,
+        184,
+        108,
+        100
+      ],
+      "foreground_pixels": 7294,
+      "ignored_low_gray_pixels": 531
+    },
+    {
+      "id": 5416,
+      "source_split": "test",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/test/meningioma/brisc2025_test_00416_me_co_t1.jpg",
+      "file_name": "test/brisc2025_test_00416_me_co_t1.jpg",
+      "width": 341,
+      "height": 395,
+      "sha256": "f55311fb8ccf1b86450233262bd00b176bd1c404e5849b59c0a3cd5e4440626b",
+      "mask": "segmentation_task/test/masks/brisc2025_test_00416_me_co_t1.png",
+      "bbox": [
+        34,
+        183,
+        106,
+        98
+      ],
+      "foreground_pixels": 7244,
+      "ignored_low_gray_pixels": 559
+    }
+  ],
+  [
+    {
+      "id": 1571,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01571_me_co_t1.jpg",
+      "file_name": "train/brisc2025_train_01571_me_co_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "fce25282f9c298280721e6608db8dd49289984e7004b61c4dd142d442735ecce",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01571_me_co_t1.png",
+      "bbox": [
+        267,
+        211,
+        117,
+        68
+      ],
+      "foreground_pixels": 4005,
+      "ignored_low_gray_pixels": 542
+    },
+    {
+      "id": 1997,
+      "source_split": "train",
+      "class_name": "meningioma",
+      "category_id": 1,
+      "source_image": "classification_task/train/meningioma/brisc2025_train_01997_me_sa_t1.jpg",
+      "file_name": "train/brisc2025_train_01997_me_sa_t1.jpg",
+      "width": 512,
+      "height": 512,
+      "sha256": "fce25282f9c298280721e6608db8dd49289984e7004b61c4dd142d442735ecce",
+      "mask": "segmentation_task/train/masks/brisc2025_train_01997_me_sa_t1.png",
+      "bbox": [
+        267,
+        211,
+        117,
+        68
+      ],
+      "foreground_pixels": 4005,
+      "ignored_low_gray_pixels": 542
+    }
+  ]
+]

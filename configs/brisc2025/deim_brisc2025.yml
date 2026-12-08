@@ -1,0 +1,63 @@
+__include__:
+  - ../deim/deim_hgnetv2_n_custom.yml
+  - ../dataset/brisc2025_detection.yml
+
+# DEIM-D-FINE-N + MS-HG Block / MS-C2f / ESCUB + BRISC2025.
+# 完整方案、基线和所有消融均使用本文件；固定模型结构继承 N 基线。
+output_dir: outputs/brisc2025/full
+
+# 训练/测试设备：单卡直接指定 GPU 序号；改为 cpu 可强制 CPU。
+device: cuda:0
+
+# 模块开关：全 true 为完整方案，全 false 为基线，可任意组合消融。
+HGNetv2:
+  agg: se
+  pretrained: false
+  use_ms_hg: true     # MS-HG Block
+
+HybridEncoder:
+  use_ms_c2f: true    # MS-C2f
+  use_escub: true     # ESCUB
+
+# 常用训练参数。
+epoches: 160          # 总训练轮数，沿用框架的 epoches 拼写
+use_amp: false        # 也可通过命令行 --use-amp 开启
+use_ema: true
+checkpoint_freq: 20   # checkpoint 保存间隔（轮）
+print_freq: 20        # 日志间隔（batch）
+
+optimizer:
+  type: AdamW
+  lr: 0.0008          # 默认学习率
+  betas: [0.9, 0.999]
+  weight_decay: 0.0001
+  params:
+    - params: '^(?=.*backbone)(?!.*norm|bn).*$'
+      lr: &backbone_lr 0.0004  # 主干学习率；下一个参数组自动复用
+    - params: '^(?=.*backbone)(?=.*norm|bn).*$'
+      lr: *backbone_lr
+      weight_decay: 0.0
+    - params: '^(?=.*(?:encoder|decoder))(?=.*(?:norm|bn|bias)).*$'
+      weight_decay: 0.0
+
+# 阶段设置：改总轮数时一并调整；stop_epoch = epoches - no_aug_epoch。
+# & 定义 YAML 锚点，* 复用数值，让同一个阶段的分界只需改一次。
+flat_epoch: &flat_epoch 78
+no_aug_epoch: 12
+lr_gamma: 1.0
+warmup_iter: 2000
+
+train_dataloader:
+  total_batch_size: 32  # 所有 GPU 的总 batch size
+  num_workers: 0        # Windows 默认 0；Linux 可按 CPU/内存调整
+  dataset:
+    transforms:
+      policy:
+        epoch: [&mosaic_start 4, *flat_epoch, &stop_epoch 148]
+  collate_fn:
+    mixup_epochs: [*mosaic_start, *flat_epoch]
+    stop_epoch: *stop_epoch
+
+val_dataloader:
+  total_batch_size: 32
+  num_workers: 0
