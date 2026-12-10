@@ -29,7 +29,6 @@ from ..misc.modality_utils import normalize_tensor_minmax_per_sample
 from ..logger_module import get_logger  
 from ..extre_module.ops import Profile
 from ..extre_module.utils import TQDM, RANK
-# from ..extre_module.yolo_metrice import get_yolo_det_metrice, get_yolo_seg_metrice 
 from ..deim.utils import coco_evaluator_per_class
 from .sample_adapter import (   
     move_samples_to_device,
@@ -37,7 +36,12 @@ from .sample_adapter import (
     select_plot_samples_for_logging,    
 )   
      
-from pycocoeval.yoloeval import get_yolo_det_metrice, get_yolo_seg_metrice   
+try:
+    from pycocoeval import yoloeval
+except ModuleNotFoundError as exc:
+    if exc.name != 'pycocoeval':
+        raise
+    yoloeval = None
    
 CLEAR_MEMORY_STEP = 100   
 TIME_DEBUG = False
@@ -580,9 +584,19 @@ def evaluate(model: torch.nn.Module, criterion: torch.nn.Module, postprocessor, 
             logger.info(GREEN + f"FPS(inference): {1000 / inference_speed:.2f}" + RESET)
 
     if yolo_metrice and is_coco_evaluator:     
-        get_yolo_det_metrice(logger, coco_evaluator, coco_det_pred_json, output_dir if test_only else None)
-        if 'segm' in coco_evaluator.coco_eval:
-            get_yolo_seg_metrice(logger, coco_evaluator, coco_seg_pred_json, save_vis=False)
+        save_dir = output_dir if test_only else None
+        if yoloeval is None:
+            from ..extre_module import yolo_metrice as local_yoloeval
+
+            if 'bbox' in coco_evaluator.coco_eval:
+                local_yoloeval.get_yolo_det_metrice(coco_evaluator, coco_det_pred_json, save_dir)
+            if 'segm' in coco_evaluator.coco_eval:
+                local_yoloeval.get_yolo_seg_metrice(coco_evaluator, coco_seg_pred_json, save_vis=False)
+        else:
+            if 'bbox' in coco_evaluator.coco_eval:
+                yoloeval.get_yolo_det_metrice(logger, coco_evaluator, coco_det_pred_json, save_dir)
+            if 'segm' in coco_evaluator.coco_eval:
+                yoloeval.get_yolo_seg_metrice(logger, coco_evaluator, coco_seg_pred_json, save_vis=False)
 
     # accumulate predictions from all images 累积并计算最终评估结果     
     if coco_evaluator is not None:   

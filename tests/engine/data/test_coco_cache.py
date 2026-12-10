@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 import torch
 from PIL import Image
-from pycocoeval import mask as mask_util
+from pycocotools import mask as mask_util
 
 ROOT = Path(__file__).resolve().parents[3]
 if str(ROOT) not in sys.path:

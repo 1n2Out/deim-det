@@ -11,9 +11,20 @@ import copy
 import numpy as np     
 import torch
 
-from pycocoeval.cocoeval import COCOeval   
-from pycocoeval.coco import COCO     
-import pycocoeval.mask as mask_util     
+try:
+    from pycocoeval.cocoeval import COCOeval
+    from pycocoeval.coco import COCO
+    import pycocoeval.mask as mask_util
+except ModuleNotFoundError as exc:
+    if exc.name != 'pycocoeval':
+        raise
+    from pycocotools.cocoeval import COCOeval
+    from pycocotools.coco import COCO
+    import pycocotools.mask as mask_util
+
+    HAS_EXTENDED_COCO_EVAL = False
+else:
+    HAS_EXTENDED_COCO_EVAL = True
 from ...core import register
 from ...misc import dist_utils
 from ...logger_module import get_logger 
@@ -43,9 +54,10 @@ class CocoEvaluator(object):
         self.using_tiny_metrice = using_tiny_metrice
         self.using_vtiny_metrice = using_vtiny_metrice
         self.max_dets = max_dets   
+        if not HAS_EXTENDED_COCO_EVAL and (using_tiny_metrice or using_vtiny_metrice or max_dets != 100):
+            raise ValueError('Tiny/very-tiny metrics and non-default max_dets require pycocoeval')
 
         self.coco_gt = {}
-        self.coco_eval = {} 
         for iou_type in iou_types:     
             if iou_type == 'segm':
                 # segm 使用降采样的 GT    
@@ -58,27 +70,20 @@ class CocoEvaluator(object):
                 # bbox 等使用原始 GT     
                 self.coco_gt[iou_type] = copy.deepcopy(coco_gt)
   
-            self.coco_eval[iou_type] = COCOeval(
-                copy.deepcopy(self.coco_gt[iou_type]),   
-                iouType=iou_type,
-                using_tiny_metrice=self.using_tiny_metrice,
-                using_vtiny_metrice=self.using_vtiny_metrice,   
-                max_dets=self.max_dets,
-            )    
-
-        self.img_ids = []   
-        self.eval_imgs = {k: [] for k in iou_types}
+        self.cleanup()
 
     def cleanup(self):   
-        self.coco_eval = {}     
-        for iou_type in self.iou_types:
-            self.coco_eval[iou_type] = COCOeval(
-                copy.deepcopy(self.coco_gt[iou_type]),   
-                iouType=iou_type,
+        options = {}
+        if HAS_EXTENDED_COCO_EVAL:
+            options = dict(
                 using_tiny_metrice=self.using_tiny_metrice,
                 using_vtiny_metrice=self.using_vtiny_metrice,
                 max_dets=self.max_dets,
             )
+        self.coco_eval = {
+            iou_type: COCOeval(copy.deepcopy(self.coco_gt[iou_type]), iouType=iou_type, **options)
+            for iou_type in self.iou_types
+        }
         self.img_ids = []
         self.eval_imgs = {k: [] for k in self.iou_types}    
    
@@ -99,16 +104,28 @@ class CocoEvaluator(object):
             coco_eval.params.imgIds = list(img_ids)
             with open(os.devnull, 'w') as devnull:
                 with contextlib.redirect_stdout(devnull):    
-                    eval_imgs = coco_eval.evaluate_()    
+                    if HAS_EXTENDED_COCO_EVAL:
+                        eval_imgs = coco_eval.evaluate_()
+                    else:
+                        coco_eval.evaluate()
+                        params = coco_eval.params
+                        categories = len(params.catIds) if params.useCats else 1
+                        eval_imgs = np.asarray(coco_eval.evalImgs, dtype=object).reshape(
+                            categories, len(params.areaRng), len(params.imgIds)
+                        )
 
             self.eval_imgs[iou_type].append(eval_imgs)
     
     def synchronize_between_processes(self):     
         for iou_type in self.iou_types:
-            self.eval_imgs[iou_type] = np.concatenate(self.eval_imgs[iou_type], 2)
-            all_img_ids = dist_utils.all_gather(self.img_ids)
-            all_eval_imgs = dist_utils.all_gather(self.eval_imgs[iou_type])  
-            self.coco_eval[iou_type].create_common_coco_eval(all_img_ids, all_eval_imgs)  
+            eval_imgs = np.concatenate(self.eval_imgs[iou_type], 2)
+            coco_eval = self.coco_eval[iou_type]
+            if HAS_EXTENDED_COCO_EVAL:
+                coco_eval.create_common_coco_eval(
+                    dist_utils.all_gather(self.img_ids), dist_utils.all_gather(eval_imgs)
+                )
+            else:
+                create_common_coco_eval(coco_eval, self.img_ids, eval_imgs)
      
     def accumulate(self):
         with open(os.devnull, 'w') as devnull:

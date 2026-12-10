@@ -124,7 +124,7 @@ class CocoDetection_Cache(torchvision.datasets.CocoDetection):
                     # 情况2: RLE 格式 (dict with 'counts' and 'size')  
                     elif isinstance(seg, dict) and 'counts' in seg:  
                         # RLE 需要解码、缩放、再编码  
-                        from pycocoeval import mask as mask_util     
+                        from .coco_eval import mask_util
  
                         # 解码 RLE 到二值 mask     
                         mask = mask_util.decode(seg)  # (h0, w0)

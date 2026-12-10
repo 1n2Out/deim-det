@@ -1,26 +1,13 @@
 import warnings
 warnings.filterwarnings('ignore')
 
-import os, sys, importlib, argparse, json
+import os, importlib, argparse, json
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Sequence
 
 import torch
 import torch.nn as nn
-
-# Export does not run evaluation, but engine registration imports its COCO modules.
-try:
-    import pycocoeval
-except ModuleNotFoundError:
-    import pycocotools
-    import pycocotools.coco
-    import pycocotools.cocoeval
-    import pycocotools.mask
-    sys.modules['pycocoeval'] = pycocotools
-    sys.modules['pycocoeval.coco'] = pycocotools.coco
-    sys.modules['pycocoeval.cocoeval'] = pycocotools.cocoeval
-    sys.modules['pycocoeval.mask'] = pycocotools.mask
 
 from engine.core import YAMLConfig
 from engine.prune.checkpoint import load_model_checkpoint

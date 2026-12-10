@@ -951,7 +951,27 @@ class MaskVisualizer:
             ax.add_patch(rect)    
 
 def coco_evaluator_per_class(coco_evaluator, iouType):
-    results_per_category = coco_evaluator.coco_eval[iouType].summarize_per_class()
+    coco_eval = coco_evaluator.coco_eval[iouType]
+    if hasattr(coco_eval, 'summarize_per_class'):
+        results_per_category = coco_eval.summarize_per_class()
+    else:
+        params = coco_eval.params
+        precision = coco_eval.eval['precision'][..., -1]
+        all_areas = precision[..., params.areaRngLbl.index('all')]
+        ap_ranges = [
+            all_areas,
+            all_areas[np.isclose(params.iouThrs, 0.50)],
+            all_areas[np.isclose(params.iouThrs, 0.75)],
+            *(precision[..., params.areaRngLbl.index(area)] for area in ('small', 'medium', 'large')),
+        ]
+        results_per_category = []
+        for index, category_id in enumerate(params.catIds):
+            aps = []
+            for ap_range in ap_ranges:
+                scores = ap_range[:, :, index]
+                scores = scores[scores > -1]
+                aps.append(round(float(scores.mean()), 3) if scores.size else -1)
+            results_per_category.append((coco_eval.cocoGt.cats[category_id]['name'], *aps))
 
     model_metrice_table = PrettyTable()   
     model_metrice_table.title = f"COCO Metrice({iouType})" 
