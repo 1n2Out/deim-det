@@ -31,6 +31,7 @@ CATEGORIES = [
     for name, category_id in CLASS_IDS.items()
 ]
 IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"}
+DEFAULT_OUTPUT_DIR = Path("../datasets/det/brisc2025_detection")
 
 
 def sha256_file(path: Path) -> str:
@@ -344,14 +345,14 @@ def write_readme(output: Path, report: dict) -> None:
 
 ## 当前项目中的训练入口
 
-默认输出位置为 `dataset/brisc2025_detection/` 时，在项目根目录运行：
+使用默认输出位置 `{DEFAULT_OUTPUT_DIR.as_posix()}/` 时，在 `deim-det` 项目根目录运行：
 
 ```text
 python train.py -c configs/brisc2025/deim_brisc2025.yml --seed 42
 python train.py -c configs/brisc2025/deim_brisc2025_test.yml --test-only -r <训练所得权重路径>
 ```
 
-对应配置继承现有 `configs_easy/deim.yml` 的训练策略；它是接入配置，不代表已对医学任务调优或完成训练验证。移动数据目录后调整 `configs/dataset/brisc2025_detection.yml` 的数据路径。
+训练配置使用 DEIM-D-FINE-N（HGNetv2-B0）。更换数据位置时同时调整 `configs/dataset/brisc2025_detection.yml` 与 `configs/brisc2025/deim_brisc2025_test.yml`。
 
 数据来源及引用请沿用原 BRISC 2025 的论文与数据使用条款。本转换不改变其授权。
 """
@@ -443,7 +444,7 @@ def convert_dataset(source, output, *, val_ratio=0.1, seed=42, mask_threshold=12
 def main(argv=None) -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", required=True, type=Path, help="Original BRISC root containing both task folders")
-    parser.add_argument("--output", type=Path, default=Path("dataset/brisc2025_detection"))
+    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT_DIR)
     parser.add_argument("--val-ratio", type=float, default=0.1)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--mask-threshold", type=int, default=127, help="Foreground pixels must be strictly above this gray value")

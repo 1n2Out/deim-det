@@ -61,8 +61,8 @@ def test_ablation_config_contract(yaml_utils):
     assert cfg['DEIMCriterion']['losses'] == ['mal', 'boxes', 'local']
     assert cfg['num_classes'] == 3
     assert cfg['epoches'] == 160
-    assert cfg['train_dataloader']['total_batch_size'] == 32
-    assert cfg['val_dataloader']['total_batch_size'] == 32
+    assert cfg['train_dataloader']['total_batch_size'] == 16
+    assert cfg['val_dataloader']['total_batch_size'] == 16
     assert cfg['train_dataloader']['dataset']['transforms']['policy']['epoch'] == [4, 78, 148]
     assert cfg['train_dataloader']['collate_fn']['mixup_epochs'] == [4, 78]
     assert cfg['train_dataloader']['collate_fn']['stop_epoch'] == 148

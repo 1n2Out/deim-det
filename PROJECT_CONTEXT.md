@@ -22,7 +22,7 @@
 ### 当前工作区事实
 
 - 本地 `dataset/{train,val,test}/annotations/data.json` 分别含 **70 / 10 / 20 张图像记录、100 / 16 / 26 个实例**；类别均为 `id=0, name=ship`，对应 `classes.txt` 为 `ship`。这些是标注文件统计，不能据此推断当前论文只研究船舶检测。
-- 当前脑肿瘤研究数据在 `dataset/brisc2025_detection/`，是独立复制和转换的三类 COCO 检测数据。推荐 train/val/test 图像数为 **4491/500/1000**，框数为 **3531/393/860**；原始 BRISC 目录未改动。当前训练主入口为 `configs/brisc2025/deim_brisc2025.yml`，采用对象式 DEIM-D-FINE-N/B0，三个创新模块默认全开，直接在该文件切换三个开关开展基线及消融（全关为基线）；轮数、batch size、学习率、阶段分界及输出目录等常用参数均在同一文件调整。独立消融配置已移除；`deim_brisc2025_test.yml` 继承主入口的模块组合与输出目录，仅将评估集切到 test。固定模型和训练策略复用 `configs/deim/deim_hgnetv2_n_custom.yml`，训练与测试共享同一 N 基线，已移除旧 easy/S 模型引用；切换说明见 `docs/MS模块消融实验.md`。划分、阈值提框、重复图像处理和完整性验证见数据集 `README.md`、`conversion_report.json`、`validation_report.json`。
+- 当前脑肿瘤研究数据存放在工作区的 `datasets/det/brisc2025_detection/`，从 DEIM 项目根目录使用 `../datasets/det/brisc2025_detection/`。这是独立转换的三类 COCO 检测数据。项目旧目录保留版本化标注和审计文件，本机的图像链接供历史实验配置使用。推荐 train/val/test 图像数为 **4491/500/1000**，框数为 **3531/393/860**；原始 BRISC 目录未改动。当前训练主入口为 `configs/brisc2025/deim_brisc2025.yml`，采用对象式 DEIM-D-FINE-N/B0，三个创新模块默认全开，直接在该文件切换三个开关开展基线及消融（全关为基线）；轮数、batch size、学习率、阶段分界及输出目录等常用参数均在同一文件调整。独立消融配置已移除；`deim_brisc2025_test.yml` 继承主入口的模块组合与输出目录，仅将评估集切到 test。固定模型和训练策略复用 `configs/deim/deim_hgnetv2_n_custom.yml`，训练与测试共享同一 N 基线，已移除旧 easy/S 模型引用；切换说明见 `docs/MS模块消融实验.md`。划分、阈值提框、重复图像处理和完整性验证见数据集 `README.md`、`conversion_report.json`、`validation_report.json`。
 - `configs_easy/dfine.yml` 和 `deim.yml` 实际默认引用 **VisDrone 外部 Linux 路径、10 类、D-FINE-S 模型图**；`configs/dataset/custom_detection.yml` 虽是 1 类，也引用外部 Linux 路径，并未自动连接本地 ship 数据。
 - `weight/hgnetv2/` 有 `PPHGNetV2_B0_stage1.pth` 和 `PPHGNetV2_B0_stage1_MG.pth`；本次未反序列化或验证这些权重。
 - 当前未见 `outputs/`、`text_embedding/`、`app/app_test_model/`；`个人科研文件夹/` 当前为空。文档中的训练结果、文本缓存、应用测试资产示例不代表本地已有对应文件。
@@ -132,7 +132,7 @@ python tests/app/test_inferencer_vs_tools.py --tasks obb,detect-mm --thrh 0.3
 
 | 修改意图 | 优先查看 | 说明 |
 |---|---|---|
-| BRISC 多类别检测数据、转换与可视化约定 | `tools/dataset/convert_brisc_to_coco.py`、`dataset/brisc2025_detection/README.md`、`configs/dataset/brisc2025_detection.yml`、`configs/brisc2025/` | 保留三类 category_id；胶质瘤红框、脑膜瘤绿框、垂体瘤蓝框。转换测试为 `tests/tools/dataset/test_convert_brisc_to_coco.py`；每张阳性图像当前只有一个由完整语义掩膜生成的框，不能据此假定已标注同图多种肿瘤或独立多病灶实例 |
+| BRISC 多类别检测数据、转换与可视化约定 | `tools/dataset/convert_brisc_to_coco.py`、`../datasets/det/brisc2025_detection/README.md`、`configs/dataset/brisc2025_detection.yml`、`configs/brisc2025/` | 保留三类 category_id；胶质瘤红框、脑膜瘤绿框、垂体瘤蓝框。转换测试为 `tests/tools/dataset/test_convert_brisc_to_coco.py`；每张阳性图像当前只有一个由完整语义掩膜生成的框，不能据此假定已标注同图多种肿瘤或独立多病灶实例 |
 | 训练入口、CLI 参数优先级 | `train.py::main/build_arg_parser`、`train_auto.py` | 后者以子进程顺序运行前者，并转发公共参数 |
 | YAML 继承、组件注册、共享参数 | `engine/core/{yaml_utils,yaml_config,workspace,_config}.py`、`engine/__init__.py` | `__include__`、`@register`、`create`、`__inject__`、`__share__`；import 会触发注册 |
 | 调整一次实验的数据、优化器、训练策略 | `configs_easy/dfine.yml`、`deim.yml`；原始方案看 `configs/dfine/`、`configs/deim/` 和 `configs/base/` | easy 文件同时给出训练组件，并另引模型图；DEIM / D-FINE 的差别也体现在增强与 MAL / VFL 等训练配置 |

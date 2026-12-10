@@ -1,12 +1,7 @@
-# 89f7cb7d-8dc7-46ac-9314-2a7004f57fbe # Byte-compiled / optimized / DLL files
+# Python 字节码、打包和测试产物
 __pycache__/
 *.py[cod]
 *$py.class
-
-# C extensions
-*.so
-
-# Distribution / packaging
 .Python
 build/
 develop-eggs/
@@ -25,184 +20,142 @@ share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+*.whl
 MANIFEST
-
-# PyInstaller
-#  Usually these files are written by a python script from a template
-#  before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
 *.spec
-
-# Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
-
-# Unit test / coverage reports
 htmlcov/
 .tox/
 .nox/
 .coverage
 .coverage.*
-.cache
+.cache/
+*.cache
 nosetests.xml
 coverage.xml
 *.cover
 *.py,cover
 .hypothesis/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+.pyre/
 
-# Translations
-*.mo
-*.pot
-
-# Django stuff:
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-
-# Flask stuff:
-instance/
-.webassets-cache
-
-# Scrapy stuff:
-.scrapy
-
-# Sphinx documentation
-docs/_build/
-
-# PyBuilder
-target/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# IPython
-profile_default/
-ipython_config.py
-
-# pyenv
-.python-version
-
-# pipenv
-#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
-#   However, in case of collaboration, if having platform-specific dependencies or dependencies
-#   having no cross-platform support, pipenv may install dependencies that don't work, or not
-#   install all needed dependencies.
-#Pipfile.lock
-
-# PEP 582; used by e.g. github.com/David-OConnor/pyflow
-__pypackages__/
-
-# Celery stuff
-celerybeat-schedule
-celerybeat.pid
-
-# SageMath parsed files
-*.sage.py
-
-# Environments
+# 本地 Python 环境与环境变量
 .env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
 .venv
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+.python-version
+__pypackages__/
 
-# Spyder project settings
-.spyderproject
-.spyproject
+# C++ 和 CUDA 扩展编译产物
+*.so
+*.so.*
+*.dylib
+*.dll
+*.pyd
+*.o
+*.obj
+*.a
+*.lib
+*.exp
+/compile_module/**/cmake-build-*/
+/compile_module/**/CMakeCache.txt
+/compile_module/**/CMakeFiles/
+/compile_module/**/cmake_install.cmake
+/compile_module/**/.ninja_deps
+/compile_module/**/.ninja_log
+/compile_module/**/build.ninja
 
-# Rope project settings
-.ropeproject
+# 数据集图像目录和旧路径下的图像链接
+/dataset/**/images
 
-# mkdocs documentation
-/site
-
-# mypy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pyre type checker
-.pyre/
-
-# PyCharm
-.idea
-
+# 模型权重、转换产物和本地模型资源
 *.pt
 *.pth
+*.ckpt
+*.safetensors
 *.onnx
+*.onnx.data
 *.engine
-*.zip
-*.html
-.DS_Store
-.vscode
-*.log
-*.mp4
+*.bin
+*.trt
+*.plan
+/weight/text-encoder/
+/text_embedding/
+/app/app_test_model/
 
-weight/text-encoder/*.ts
-weight/text-encoder/*.model
+# 训练、评估和实验跟踪输出
 output/
 outputs/
-dataloader_obb_output/
-featuremap_result/
-heatmap_result/
-inference_result/
-vis_masks/
-vis_match/
-
-configs/test/cutmark.yml
-configs/test/dfine_hgnetv2_s_seg.yml
-
-.codex
-.tests
-
-*.cache
-work.md
-# draw.md
-
-outputs_tests
-weight/text-encoder
-text_embedding
-docs/plans
-.worktrees/
-app/app_test_model
-tools/ov/export_*
-# ================= 本项目定制（DEIM + BRISC2025）=================
-# --- 数据集：图像不入库（约146MB/6101张），保留标注/清单/说明（小文件，保证划分可复现） ---
-dataset/**/images/
-# 如需连标注也不入库，改为忽略整个 dataset/ 并删掉上面一行
-
-# --- 训练产物与后台日志 ---
+outputs_tests/
 nohup_logs/
 logs/
 runs/
 swanlog/
 wandb/
-*.tfevents*
 summary/
+*.tfevents*
+*.log
+nohup.out
 
-# --- 模型权重（*.pth/*.pt/*.onnx/*.engine 上方已忽略，这里补齐其他格式） ---
-*.safetensors
-*.bin
-*.trt
-*.plan
+# 数据加载调试、推理和可视化输出
+dataloader_output/
+dataloader_obb_output/
+dataloader_output_multimodal/
+featuremap_result/
+heatmap_result/
+inference_result/
+inference_results/
+tp_fp_fn_visual/
+vis_masks/
+vis_match/
+/profile_out.txt
+/*.html
+/*.mp4
+/*.zip
+/*.tar
+/*.tar.gz
+/*.tgz
+flagged/
+gradio_cached_examples/
 
-# --- Windows 编译产物（compile_module 在 Windows 上编译时生成） ---
-*.pyd
-*.exp
-*.lib
-*.obj
-
-# --- 系统/编辑器杂项 ---
+# 本地配置、编辑器与工作目录
+/configs/test/cutmark.yml
+/configs/test/dfine_hgnetv2_s_seg.yml
+/tools/ov/export_*
+/docs/plans/
+/docs/_build/
+/site/
+/work.md
+.codex/
+.tests/
+.worktrees/
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+.DS_Store
 Thumbs.db
 ehthumbs.db
 desktop.ini
 *.bak
 *.tmp
 ~$*
-
-# --- Gradio 应用运行时产物 ---
-flagged/
-gradio_cached_examples/

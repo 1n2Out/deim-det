@@ -1,4 +1,4 @@
-# 独立转换副本；不读取或修改 BRISC 原始目录。
+# 共享的 BRISC2025 COCO 检测数据，路径相对于 deim-det 项目根目录。
 task: detection
 num_classes: 3
 remap_mscoco_category: false
@@ -9,15 +9,15 @@ evaluator:
 train_dataloader:
   dataset:
     type: CocoDetection
-    img_folder: dataset/brisc2025_detection/images
-    ann_file: dataset/brisc2025_detection/annotations/instances_train.json
+    img_folder: ../datasets/det/brisc2025_detection/images
+    ann_file: ../datasets/det/brisc2025_detection/annotations/instances_train.json
     return_masks: false
   num_workers: 0
 
 val_dataloader:
   dataset:
     type: CocoDetection
-    img_folder: dataset/brisc2025_detection/images
-    ann_file: dataset/brisc2025_detection/annotations/instances_val.json
+    img_folder: ../datasets/det/brisc2025_detection/images
+    ann_file: ../datasets/det/brisc2025_detection/annotations/instances_val.json
     return_masks: false
   num_workers: 0

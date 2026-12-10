@@ -40,13 +40,13 @@
 
 ## 当前项目中的训练入口
 
-默认输出位置为 `dataset/brisc2025_detection/` 时，在项目根目录运行：
+共享数据位于工作区的 `datasets/det/brisc2025_detection/`。训练和测试从 `deim-det` 项目根目录运行，通过 `../datasets/det/brisc2025_detection/` 使用同一套标注与图像。
 
 ```text
 python train.py -c configs/brisc2025/deim_brisc2025.yml --seed 42
 python train.py -c configs/brisc2025/deim_brisc2025_test.yml --test-only -r <训练所得权重路径>
 ```
 
-训练入口采用 DEIM-D-FINE-N（HGNetv2-B0），默认启用 MS-HG Block、MS-C2f 和 ESCUB；完整方案、基线及消融统一使用同一训练配置，直接调整其中的三个模块开关、训练轮数、batch size、学习率及输出目录。完整方案与消融共享模型和训练策略，尚不代表已完成医学任务训练验证。移动数据目录后调整 `configs/dataset/brisc2025_detection.yml` 的数据路径。模块开关及测试说明见 `docs/MS模块消融实验.md`。
+训练入口采用 DEIM-D-FINE-N（HGNetv2-B0），默认启用 MS-HG Block、MS-C2f 和 ESCUB。完整方案、基线及消融统一使用同一训练配置。更换数据位置时同时调整 `configs/dataset/brisc2025_detection.yml` 与 `configs/brisc2025/deim_brisc2025_test.yml`。模块开关及测试说明见 `docs/MS模块消融实验.md`。
 
 数据来源及引用请沿用原 BRISC 2025 的论文与数据使用条款。本转换不改变其授权。

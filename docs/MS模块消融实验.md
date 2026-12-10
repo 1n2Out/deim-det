@@ -31,7 +31,7 @@ python train.py -c configs/brisc2025/deim_brisc2025.yml --seed 0
 
 模型固定为 **DEIM-D-FINE-N（HGNetv2-B0）**：P4/P5 双尺度、hidden_dim=128、3 层 DFINE 解码器。
 固定结构复用 `configs/deim/deim_hgnetv2_n_custom.yml`，BRISC 数据路径集中在
-`configs/dataset/brisc2025_detection.yml`。不再提供独立的消融训练配置。
+`configs/dataset/brisc2025_detection.yml`，从 `deim-det` 项目根目录读取 `../datasets/det/brisc2025_detection/`。不再提供独立的消融训练配置。
 
 日常在唯一训练配置中调整以下内容：
 
@@ -42,14 +42,14 @@ python train.py -c configs/brisc2025/deim_brisc2025.yml --seed 0
 | HybridEncoder.use_escub | ESCUB 开关 | true |
 | output_dir | 结果输出目录，每组实验单独设置 | outputs/brisc2025/full |
 | epoches | 总训练轮数，保留框架字段拼写 | 160 |
-| train_dataloader.total_batch_size | 所有 GPU 的训练总 batch size | 32 |
-| val_dataloader.total_batch_size | 验证总 batch size | 32 |
+| train_dataloader.total_batch_size | 所有 GPU 的训练总 batch size | 16 |
+| val_dataloader.total_batch_size | 验证总 batch size | 16 |
 | train_dataloader.num_workers / val_dataloader.num_workers | 数据加载进程数 | 0 |
 | optimizer.lr | 默认学习率 | 0.0008 |
 | optimizer.params 第一组的 lr | 主干学习率，第二组通过 YAML 锚点复用 | 0.0004 |
 | optimizer.weight_decay | 权重衰减 | 0.0001 |
 | use_amp / use_ema | AMP / EMA | false / true |
-| checkpoint_freq / print_freq | 权重保存轮数间隔 / 日志 batch 间隔 | 20 / 20 |
+| checkpoint_freq / print_freq | 权重保存轮数间隔 / 日志 batch 间隔 | 20 / 50 |
 
 三个开关全 true 为完整方案，全 false 为基线；其他 true/false 组合用于单模块或组合消融。
 例如，仅启用 MS-C2f 时设置：
@@ -87,7 +87,7 @@ python train.py -c configs/brisc2025/deim_brisc2025_test.yml --test-only -r outp
 也可以始终使用同一主配置，通过命令行切换测试集：
 
 ```powershell
-python train.py -c configs/brisc2025/deim_brisc2025.yml --test-only -r outputs/brisc2025/full/best_stg2.pth -u val_dataloader.dataset.ann_file=dataset/brisc2025_detection/annotations/instances_test.json
+python train.py -c configs/brisc2025/deim_brisc2025.yml --test-only -r outputs/brisc2025/full/best_stg2.pth -u val_dataloader.dataset.ann_file=../datasets/det/brisc2025_detection/annotations/instances_test.json
 ```
 
 验证配置和所有开关组合：

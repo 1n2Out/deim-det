@@ -6,4 +6,4 @@ __include__:
 # 输出目录继承主配置，评估程序会自动追加 _eval。
 val_dataloader:
   dataset:
-    ann_file: dataset/brisc2025_detection/annotations/instances_test.json
+    ann_file: ../datasets/det/brisc2025_detection/annotations/instances_test.json
