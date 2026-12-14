@@ -1,0 +1,18 @@
+% !TeX root = ../../main.tex
+% 将本文件与 MDCF.pdf 放在 chapters/chapter4_deim_detection/。
+% 在 02_04_context_fusion.tex 的模块介绍段末加入
+% \input{chapters/chapter4_deim_detection/fig_mdcf}
+% 将原段落中的 \ref{TODO_FIG} 换为 \ref{fig:deim-mdcf}。
+% 如需紧凑版，文件名改为 MDCF-compact.pdf，略去对子图 (e) 的说明。
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{chapters/chapter4_deim_detection/MDCF.pdf}
+    \caption{多膨胀率上下文融合模块（MDCF）的结构与并行采样方式}
+    \label{fig:deim-mdcf}
+\end{figure}
+% 以下读图说明可按需放入正文。
+% 图~\ref{fig:deim-mdcf}(a) 以 \(m=2\) 为例，分流后的 \(Q_0,Q_1\) 与两个处理单元的输出 \(Q_2,Q_3\) 沿通道维拼接。
+% 图~\ref{fig:deim-mdcf}(b) 展开单个 C3k 处理单元，处理分支串联两个多膨胀率残差单元。
+% 图~\ref{fig:deim-mdcf}(c) 中，拼接条带的高度对应各分支的输出通道数，比例为 \(2:1:1\)。
+% 图~\ref{fig:deim-mdcf}(d) 中，每组采样均包含中心位置 \(p\) 和八个外围位置，单轴跨度为 \(2d+1\) 格。
+% 图~\ref{fig:deim-mdcf}(e) 以特征步幅 16、32 为例，展示输入图像上相邻采样中心的间距。该间距并不等同于整个模块的感受野。

@@ -1,0 +1,18 @@
+% !TeX root = ../../main.tex
+% 将本文件和 DEIM-D-FINE-N.pdf 放到 chapters/chapter2_related_theory/。
+% 在 03_02_dfine.tex 第一段后插入 \input{chapters/chapter2_related_theory/fig_deim_architecture}
+% 对应图号引用使用 \ref{fig:deim-dfine-baseline}。本图与原简图二选一。
+% 如需三尺度示例，将下一行的 N 改为 S，并放入 DEIM-D-FINE-S.pdf。
+\begin{figure}[htbp]
+    \centering
+    \def\deimvariant{N}
+    \includegraphics[width=\linewidth]{chapters/chapter2_related_theory/DEIM-D-FINE-\deimvariant.pdf}
+    \caption{DEIM-D-FINE-\deimvariant{} 的网络结构与训练阶段的匹配优化}
+    \label{fig:deim-dfine-baseline}
+\end{figure}
+% N 版从第 3、4 阶段取特征，S 版从第 2、3、4 阶段取特征。两版均使用三层解码器。
+% 仅展示主干数据流，省略部分投影、归一化、残差与门控旁路。
+% 编码器输出用于初始化目标查询与参考框，并为各层交叉注意力提供多尺度特征。
+% FDR 插图中虚线为同一初始框，实线为不同解码层的预测框。
+% MRI 输入取自 BRISC 2025 的 brisc2025_test_00347_me_ax_t1.jpg。
+% 特征、分类得分、偏移分布和边界框均为机制示意。

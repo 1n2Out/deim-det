@@ -1,0 +1,15 @@
+% 将本文件和 DEIM-overview.pdf 一起放到 chapters/chapter4_deim_detection/。
+% 从论文根目录编译，沿用第四章已有的图标签。只显示主图时将文件名改为 DEIM-main.pdf。
+% 图示采用三尺度和 GDSConv 方案。投稿前须与实际实验配置核对。
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{chapters/chapter4_deim_detection/DEIM-overview.pdf}
+    \caption{脑肿瘤检测网络的三尺度结构与关键模块示意}
+    \label{fig:deim-overview}
+\end{figure}
+% 正文可用的读图说明
+% 骨干网络输出的 \(S_3,S_4,S_5\) 分别对应步幅 8、16 和 32。
+% 图中以步幅 8 和 16 的两层特征为例，\(L\) 为细尺度横向特征，
+% \(H\) 为步幅 16 的自顶向下融合结果，\(T=P_3\) 和 \(B=P_4\) 为该尺度对的输出。
+% 右侧绿色框来自 BRISC 2025 数据集标注，仅用于说明输出形式。
+% 样本为 brisc2025_test_00342_me_ax_t1.jpg，标注来自 instances_test.json。

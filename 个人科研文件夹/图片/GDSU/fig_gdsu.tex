@@ -1,0 +1,22 @@
+% !TeX root = ../../main.tex
+% 将本文件与 GDSU.pdf 放在 chapters/chapter4_deim_detection/。
+% 在 02_03_shift_upsampling.tex 的模块介绍段后加入
+% \input{chapters/chapter4_deim_detection/fig_gdsu}
+% 将该段中的图号引用改成 \ref{fig:deim-gdsu}。
+% 使用紧凑版时将文件名替换为 GDSU-compact.pdf，并略去对子图 (c) 的说明。
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{chapters/chapter4_deim_detection/GDSU.pdf}
+    \caption{分组定向移位上采样模块（GDSU）的结构与四邻域取值方式}
+    \label{fig:deim-gdsu}
+\end{figure}
+% 可选的正文说明
+% 图~\ref{fig:deim-gdsu}(a) 中，最近邻上采样将粗网格中的一个响应复制到
+% \(2\times2\) 的细网格区域。GDSU 仅作用于高层特征 \(H\)，
+% 横向特征 \(L\) 在跨尺度拼接前保留原有的空间对应关系。
+% 图~\ref{fig:deim-gdsu}(b) 中，数字标识移位前的空间位置，与特征响应的大小无关。
+% 以黑框标出的位置 \(p=(1,1)\) 为例，按行从 1 开始编号时该位置为 6。
+% 四组特征分别向下、向上、向右和向左循环移位一格后，
+% 位置 \(p\) 依次接收来自编号 2、10、5、7 的通道组。
+% 图~\ref{fig:deim-gdsu}(c) 对比同一内部位置在有无移位时逐点卷积的输入来源，
+% 两种情况下输入通道数均为 \(C\)。

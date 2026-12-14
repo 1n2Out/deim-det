@@ -1,0 +1,17 @@
+% !TeX root = ../../main.tex
+% 将本文件和 LGSR.pdf 放在 chapters/chapter4_deim_detection/ 下。
+% 在 02_02_local_gating.tex 的介绍段末插入
+% \input{chapters/chapter4_deim_detection/fig_lgsr}
+% 同段图号引用改为 \ref{fig:deim-lgsr}。
+% 若篇幅受限，将下方 LGSR.pdf 换为 LGSR-compact.pdf。
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{chapters/chapter4_deim_detection/LGSR.pdf}
+    \caption{局部门控与空间重加权模块（LGSR）的结构及工作原理}
+    \label{fig:deim-lgsr}
+\end{figure}
+% 详图的补充说明，可按需加入正文
+% 图~\ref{fig:deim-lgsr}(a) 中，块输入与各层输出共同参与通道拼接，虚线表示可选的块级残差。
+% 图~\ref{fig:deim-lgsr}(b) 和 (c) 分别展示聚合前的局部门控和聚合后的空间重加权。
+% 两组数值为独立构造的示例，描边标出各组内比较的两个位置。
+% 图 (c) 采用样本方差 \(s_c^2=0.0625\) 和 \(\lambda=10^{-4}\)，权重与加权结果分别保留两位小数。

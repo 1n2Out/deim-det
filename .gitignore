@@ -80,8 +80,20 @@ __pypackages__/
 /compile_module/**/.ninja_log
 /compile_module/**/build.ninja
 
-# 数据集图像目录和旧路径下的图像链接
+# 本地数据集图像和图像链接，保留标注与转换脚本
 /dataset/**/images
+
+# 根目录和数据集目录中的压缩包
+/*.7z
+/*.zip
+/*.tar
+/*.tar.gz
+/*.tgz
+/dataset/**/*.7z
+/dataset/**/*.zip
+/dataset/**/*.tar
+/dataset/**/*.tar.gz
+/dataset/**/*.tgz
 
 # 模型权重、转换产物和本地模型资源
 *.pt
@@ -95,6 +107,7 @@ __pypackages__/
 *.trt
 *.plan
 /weight/text-encoder/
+/权重
 /text_embedding/
 /app/app_test_model/
 
@@ -113,6 +126,7 @@ summary/
 nohup.out
 
 # 数据加载调试、推理和可视化输出
+/tmp/
 dataloader_output/
 dataloader_obb_output/
 dataloader_output_multimodal/
@@ -126,12 +140,14 @@ vis_match/
 /profile_out.txt
 /*.html
 /*.mp4
-/*.zip
-/*.tar
-/*.tar.gz
-/*.tgz
 flagged/
 gradio_cached_examples/
+
+# 本地论文草稿与导出的图稿，保留绘图脚本和 TeX 源文件
+/最后草稿.pdf
+/个人科研文件夹/图片/**/*.pdf
+/个人科研文件夹/图片/**/*.png
+/个人科研文件夹/图片/**/*.svg
 
 # 本地配置、编辑器与工作目录
 /configs/test/cutmark.yml

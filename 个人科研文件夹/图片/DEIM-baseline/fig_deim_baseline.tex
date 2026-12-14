@@ -1,0 +1,16 @@
+% !TeX root = ../../main.tex
+% 与 DEIM-D-FINE.pdf 一起放在 chapters/chapter2_related_theory/。
+% 可在 03_02_dfine.tex 第一段后插入 \input{chapters/chapter2_related_theory/fig_deim_baseline}
+% 并将该段的 \ref{TODO_FIG} 改为 \ref{fig:deim-dfine-baseline}。
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{chapters/chapter2_related_theory/DEIM-D-FINE.pdf}
+    \caption{DEIM-D-FINE 的检测流程与训练阶段的匹配优化}
+    \label{fig:deim-dfine-baseline}
+\end{figure}
+% 可选的正文说明
+% 上方展示 D-FINE 的检测流程。解码器以同一初始框（虚线）为参照，
+% 逐层更新边界偏移分布并细化预测框（实线）。下方展示 DEIM 的两项训练策略。
+% 匹配示意中的方框代表标注目标，圆点代表目标查询，空心圆表示未匹配查询。
+% 输入图像取自 BRISC 2025 的 brisc2025_test_00347_me_ax_t1.jpg。
+% 分布、类别得分和边界框为示意图形。正文应引用 D-FINE 与 DEIM 原论文。
