@@ -1,0 +1,7 @@
+__include__:
+  - ./rtdetrv3_r18_brisc2025.yml
+
+# 仅供 --test-only 使用。按验证集 COCO AP 选好权重后再评估测试集。
+val_dataloader:
+  dataset:
+    ann_file: ../datasets/det/brisc2025_detection/annotations/instances_test.json

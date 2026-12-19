@@ -1,0 +1,31 @@
+__include__:
+  - ../deimv2/deimv2_hgnetv2_n_coco.yml
+  - ../dataset/brisc2025_detection.yml
+
+# 保留 DEIMv2-N 的 CopyBlend 和匹配策略，训练预算与 BRISC2025 基线一致。
+output_dir: outputs/brisc2025/deimv2_hgnetv2_n
+device: cuda:0
+seed: 0
+epoches: 160
+use_amp: false
+use_ema: true
+checkpoint_freq: 20
+print_freq: 50
+
+HGNetv2:
+  pretrained: false
+  use_ms_hg: false
+
+warmup_iter: 2000
+flat_epoch: 78
+no_aug_epoch: 12
+
+train_dataloader:
+  total_batch_size: 16
+  num_workers: 0
+  collate_fn:
+    base_size_repeat: null
+
+val_dataloader:
+  total_batch_size: 16
+  num_workers: 0

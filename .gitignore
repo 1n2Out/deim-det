@@ -149,6 +149,16 @@ gradio_cached_examples/
 /个人科研文件夹/图片/**/*.png
 /个人科研文件夹/图片/**/*.svg
 
+# BRISC2025 多模型对比仅跟踪定稿，排除候选图与其他导出文件
+/个人科研文件夹/图片/多模型对比/candidates/
+/个人科研文件夹/图片/多模型对比/paper/*
+!/个人科研文件夹/图片/多模型对比/paper/recommended_6x6.png
+!/个人科研文件夹/图片/多模型对比/paper/recommended_6x6.pdf
+!/个人科研文件夹/图片/多模型对比/paper/recommended_6x6_clean.png
+!/个人科研文件夹/图片/多模型对比/paper/recommended_6x6_clean.pdf
+!/个人科研文件夹/图片/多模型对比/paper/recommended_6x6_full.png
+!/个人科研文件夹/图片/多模型对比/paper/recommended_6x6_full.pdf
+
 # 本地配置、编辑器与工作目录
 /configs/test/cutmark.yml
 /configs/test/dfine_hgnetv2_s_seg.yml

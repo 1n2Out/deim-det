@@ -1,0 +1,40 @@
+__include__:
+  - ../rtdetrv3/rtdetrv3_r18vd_120e_custom.yml
+  - ../dataset/brisc2025_detection.yml
+
+# RT-DETRv3-R18 横向对比。继承 O2M-C、MGSA 和 O2M-T，保留 VFL 和框损失。
+output_dir: outputs/brisc2025/rtdetrv3_r18
+device: cuda:0
+seed: 0
+epoches: 160
+use_amp: false
+use_ema: true
+checkpoint_freq: 20
+print_freq: 50
+
+PResNet:
+  pretrained: false
+
+optimizer:
+  lr: 0.0001
+
+warmup_iter: 2000
+flat_epoch: 78
+no_aug_epoch: 12
+lr_gamma: 1.0
+
+# 固定 640 × 640，不启用多尺度。最后 12 轮关闭策略控制的增强。
+train_dataloader:
+  total_batch_size: 16
+  num_workers: 0
+  dataset:
+    transforms:
+      policy:
+        epoch: &stop_epoch 148
+  collate_fn:
+    base_size_repeat: null
+    stop_epoch: *stop_epoch
+
+val_dataloader:
+  total_batch_size: 16
+  num_workers: 0
